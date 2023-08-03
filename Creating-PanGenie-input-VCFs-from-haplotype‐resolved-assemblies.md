@@ -15,3 +15,5 @@ The callset-VCF can then be used to convert the bubble genotypes into genotypes 
 cat pangenie_genotyping.vcf | python3 convert-to-biallelic.py <callset-VCF> > pangenie_genotyping_biallelic.vcf
 
 ```
+
+The script `` convert-to-biallelic.py `` is provided [here](https://github.com/eblerjana/pangenie/blob/master/pipelines/run-from-callset/scripts/convert-to-biallelic.py).
