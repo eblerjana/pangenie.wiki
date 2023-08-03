@@ -3,6 +3,15 @@ The pipeline produces two ouput VCFs. A mulit-allelic graph-VCF and a bi-allelic
 
 The graph-VCF can be used as input to PanGenie to genotype graph bubbles:
 
+``` bat
+PanGenie -i <input-reads> -v <graph-vcf> -r <reference-genome> -o pangenie -j 24 -t 24
+
+```
 
 
 The callset-VCF can then be used to convert the bubble genotypes into genotypes for all variant alleles nested inside of bubbles:
+
+``` bat
+cat pangenie_genotyping.vcf | python3 convert-to-biallelic.py <callset-VCF> > pangenie_genotyping_biallelic.vcf
+
+```
