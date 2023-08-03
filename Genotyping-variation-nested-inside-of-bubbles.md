@@ -21,4 +21,7 @@ cat pangenie_genotyping.vcf | python3 convert-to-biallelic.py <callset-VCF> > pa
 
 ```
 
+The script `` convert-to-biallelic.py `` is provided [here](https://github.com/eblerjana/pangenie/blob/master/pipelines/run-from-callset/scripts/convert-to-biallelic.py).
+
+
 The first step is running PanGenie, and the second step uses the annotations in the VCFs to translate bubble genotypes to genotypes for all variant alleles. Thus, the final VCF contains exactly the same records as the callset-VCF, just with genotypes added for all these variants.
