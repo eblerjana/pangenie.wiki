@@ -1,6 +1,8 @@
-Welcome to the PanGenie Wiki! 
-
 This page will explain in detail how to run PanGenie on different datasets.
+
+## Required input data
+
+TODO
 
 ## Running PanGenie on HPRC data
 
