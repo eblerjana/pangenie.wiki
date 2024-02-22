@@ -33,6 +33,6 @@ The script `` convert-to-biallelic.py `` is provided [here](https://github.com/e
 
 # Preparing PanGenie-ready VCFs from Minigraph-Cactus graphs
 
-You can also generate your own PanGenie-ready VCFs from a Minigraph-Cactus graph containing **human** samples. What you need in order to do so, is the raw VCFs produced using `` vg decompose `` from the graph, as well as the GFA file of the graph itself. For the HPRC MC-graph, these VCFs are available from https://github.com/human-pangenomics/hpp_pangenome_resources/tree/main ("Raw VCF" in section "Minigraph-Cactus"). 
+You can also generate your own PanGenie-ready VCFs from a Minigraph-Cactus graph containing **human** samples. What you need in order to do so, is the VCFs produced by the (Minigraph-Cactus pipeline)[https://github.com/ComparativeGenomicsToolkit/cactus], as well as the GFA file of the graph itself. 
 
 The pipeline provided here: https://github.com/eblerjana/genotyping-pipelines/tree/main/prepare-vcf-MC can then be used in order to produce a graph-VCF as well as the corresponding callset-VCF in the same format as explained in Section [Genotyping variation nested inside of bubbles](https://github.com/eblerjana/pangenie/wiki/A:--Genotyping-variation-nested-inside-of-bubbles). Again, the same commands as listed above can be used to run PanGenie and the postprocessing step.
